@@ -1,6 +1,6 @@
 # QA report: structure and cohesion
 
-Generated 2026-12-17 07:07 by `site/build_site.py`. 405 of 405 checks pass.
+Generated 2026-12-17 07:14 by `site/build_site.py`. 405 of 405 checks pass.
 
 Automatic checks of structure only: each section opens with an overview that names its story thread (consistency, real evidence, safe use); each paragraph states its point in a short opening sentence; every chart has a reading guide; sections end with a bridge to the next. They cannot judge meaning, so a human read-through is still needed.
 
@@ -256,11 +256,11 @@ Automatic checks of structure only: each section opens with an overview that nam
 | next | point first, clear sentences | PASS | Human scores are the only way to test accuracy rather than agreement. … |
 | next | point first, clear sentences | PASS | Before any real use, every model rating should be treated as a draft. … |
 | next | point first, clear sentences | PASS | Update · 15 Dec 2026 Run 3 has started with a focused design, and its … |
-| next | point first, clear sentences | PASS | The schedule now runs in stages (status of Thu 17 Dec, 07:07). Models … |
-| next | point first, clear sentences | PASS | Run 3 has done 17,161 of its 50,040 planned ratings; progress and resu… |
+| next | point first, clear sentences | PASS | The schedule now runs in stages (status of Thu 17 Dec, 07:13). Models … |
+| next | point first, clear sentences | PASS | Run 3 has done 17,183 of its 50,040 planned ratings; progress and resu… |
 | next | point first, clear sentences | PASS | Update · 16 Dec 2026 Run 3 has started with a focused design, and its … |
-| next | point first, clear sentences | PASS | The schedule now runs in stages (status of Thu 17 Dec, 07:07). Models … |
-| next | point first, clear sentences | PASS | Run 3 has done 17,161 of its 50,040 planned ratings; progress and resu… |
+| next | point first, clear sentences | PASS | The schedule now runs in stages (status of Thu 17 Dec, 07:13). Models … |
+| next | point first, clear sentences | PASS | Run 3 has done 17,183 of its 50,040 planned ratings; progress and resu… |
 | run3 | point first, clear sentences | PASS | Run 3 is running now, so every number in this section is partial and p… |
 | run3 | point first, clear sentences | PASS | The design below was set on 15 Dec 2026 and is kept as it was set. Cha… |
 | run3 | point first, clear sentences | PASS | Update · 15 Dec 2026 The Run 3 scope changed as listed here; the desig… |
@@ -376,5 +376,5 @@ Automatic checks of structure only: each section opens with an overview that nam
 | pipeline | point first, clear sentences | PASS | Update · 15 Dec 2026 Run 3 runs a smaller scope first, so these full-d… |
 | pipeline | point first, clear sentences | PASS | Run 3 now times the bigger models on this laptop, with several request… |
 | pipeline | point first, clear sentences | PASS | Its current scope plans 50,040 ratings. At today's speeds, the steps l… |
-| pipeline | point first, clear sentences | PASS | The schedule now runs in stages (status of Thu 17 Dec, 07:07). Models … |
+| pipeline | point first, clear sentences | PASS | The schedule now runs in stages (status of Thu 17 Dec, 07:13). Models … |
 
