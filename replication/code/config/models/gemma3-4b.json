@@ -1,0 +1,38 @@
+{
+  "frozen_at": "2026-12-14T18:55:02+00:00",
+  "wave": 2,
+  "model_id": "gemma3-4b",
+  "display_name": "Gemma 3 4B IT",
+  "ollama_tag": "gemma3:4b-it-q4_K_M",
+  "available": true,
+  "blocker": null,
+  "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+  "size_bytes": 3350272403,
+  "family": "gemma3",
+  "parameter_size": "3.9B",
+  "quantization": "Q4_K_M",
+  "format": "gguf",
+  "native_context_length": 131072,
+  "template_sha256": "e0a42594d802e5d31cdc786deb4823edb8adff66094d49de8fffe976d753e348",
+  "modelfile_parameters": "stop                           \"<end_of_turn>\"\ntemperature                    1\ntop_k                          64\ntop_p                          0.95",
+  "license_head": "Gemma Terms of Use ",
+  "license_sha256": "dd084c7d92a3c1c14cc09ae77153b903fd2024b64a100a0cc8ec9316063d2dbc",
+  "capabilities": [
+    "completion",
+    "vision"
+  ],
+  "inference": {
+    "backend": "ollama",
+    "options": {
+      "temperature": 0,
+      "top_k": 1,
+      "repeat_penalty": 1.0,
+      "num_ctx": 8192
+    },
+    "num_predict_initial": 2048,
+    "min_reassess_predict": 1024,
+    "seed_rule": "int(eval_id[:8], 16) % 2**31",
+    "structured_output": "JSON Schema via Ollama `format`",
+    "determinism_note": "temperature 0 + top_k 1; not guaranteed bit-identical under concurrent batching"
+  }
+}

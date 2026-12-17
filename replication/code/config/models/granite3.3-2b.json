@@ -1,0 +1,38 @@
+{
+  "frozen_at": "2026-12-14T18:55:02+00:00",
+  "wave": 1,
+  "model_id": "granite3.3-2b",
+  "display_name": "Granite 3.3 2B Instruct",
+  "ollama_tag": "granite3.3:2b",
+  "available": true,
+  "blocker": null,
+  "digest": "07bd1f170855240f9e162bf54ea494a8bc1c73d8cbd1365d7fccbeb7d2504947",
+  "size_bytes": 1545321637,
+  "family": "granite",
+  "parameter_size": "2.5B",
+  "quantization": "Q4_K_M",
+  "format": "gguf",
+  "native_context_length": 131072,
+  "template_sha256": "3da071a01bbe5a1aa1e9766149ff67ed2b232f63d55e6ed50e3777b74536a67f",
+  "modelfile_parameters": null,
+  "license_head": "Apache License",
+  "license_sha256": "4a99a6dd617d9f901f29fe91925d5032600fcd78f315a9fa78c1667c950a3a5f",
+  "capabilities": [
+    "completion",
+    "tools"
+  ],
+  "inference": {
+    "backend": "ollama",
+    "options": {
+      "temperature": 0,
+      "top_k": 1,
+      "repeat_penalty": 1.0,
+      "num_ctx": 8192
+    },
+    "num_predict_initial": 2048,
+    "min_reassess_predict": 1024,
+    "seed_rule": "int(eval_id[:8], 16) % 2**31",
+    "structured_output": "JSON Schema via Ollama `format`",
+    "determinism_note": "temperature 0 + top_k 1; not guaranteed bit-identical under concurrent batching"
+  }
+}

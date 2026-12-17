@@ -1,0 +1,89 @@
+{
+  "version": "scope-v1",
+  "elements": {
+    "E01": {
+      "element_id": "E01",
+      "element_name": "Data Trends",
+      "scope": "per_priority",
+      "rationale": "Original rubric: 'teams should self-assess each priority'; detailed rubric scope 'Per priority'."
+    },
+    "E02": {
+      "element_id": "E02",
+      "element_name": "Root Cause",
+      "scope": "per_priority",
+      "rationale": "Original rubric: 'teams should self-assess each priority'; detailed rubric scope 'Per priority'."
+    },
+    "E03": {
+      "element_id": "E03",
+      "element_name": "Priority Need",
+      "scope": "per_priority",
+      "rationale": "Original rubric: 'teams should self-assess each priority'; detailed rubric scope 'Per priority'."
+    },
+    "E04": {
+      "element_id": "E04",
+      "element_name": "Needs Assessment: Overall",
+      "scope": "per_priority",
+      "rationale": "Needs Assessment 'Overall' row; detailed rubric CEP-R04 is scoped 'Per priority' (coherence of data trends, root causes and priority need within each priority)."
+    },
+    "E05": {
+      "element_id": "E05",
+      "element_name": "SMART Goals",
+      "scope": "per_priority",
+      "rationale": "Original rubric: 'teams should self-assess each priority'; detailed rubric scope 'Per priority'."
+    },
+    "E06": {
+      "element_id": "E06",
+      "element_name": "Progress Targets & Key Performance Indicators (KPIs)",
+      "scope": "per_priority",
+      "rationale": "Original rubric: 'teams should self-assess each priority'; detailed rubric scope 'Per priority'."
+    },
+    "E07": {
+      "element_id": "E07",
+      "element_name": "Key Strategies",
+      "scope": "per_priority",
+      "rationale": "Original rubric: 'teams should self-assess each priority'; detailed rubric scope 'Per priority'."
+    },
+    "E08": {
+      "element_id": "E08",
+      "element_name": "Action Steps",
+      "scope": "per_priority",
+      "rationale": "Original rubric: 'teams should self-assess each priority'; detailed rubric scope 'Per priority'."
+    },
+    "E09": {
+      "element_id": "E09",
+      "element_name": "SIG Expenditures for TSI, ATSI and CSI schools",
+      "scope": "per_priority_sig",
+      "rationale": "Detailed rubric: 'SIG-funded TSI, ATSI or CSI schools; assess relevant priority; N/A if confirmed no SIG funding.' Evaluated for each priority containing a 'School Improvement Grant (SIG) Expenditures' section in a TSI/ATSI/CSI plan; LSI plans are NOT_APPLICABLE; unknown/ambiguous designation -> APPLICABILITY_UNKNOWN."
+    },
+    "E10": {
+      "element_id": "E10",
+      "element_name": "Implementation Monitoring",
+      "scope": "per_priority",
+      "rationale": "Original rubric: 'teams should self-assess each priority'; detailed rubric scope 'Per priority'."
+    },
+    "E11": {
+      "element_id": "E11",
+      "element_name": "Family & Community Engagement",
+      "scope": "per_priority",
+      "rationale": "Original rubric: 'teams should self-assess each priority'; detailed rubric scope 'Per priority'."
+    },
+    "E12": {
+      "element_id": "E12",
+      "element_name": "Action Steps: Overall",
+      "scope": "whole_plan",
+      "rationale": "Original rubric: 'review the Overall section under Action Steps after the full plan has been written to assess the plan as a whole'; detailed rubric CEP-R12 scope 'Whole plan'. Evaluated once per document and condition."
+    }
+  },
+  "priority_rules": {
+    "PRESENT": "Section 5 priority heading found with page content -> evaluate per-priority elements.",
+    "NOT_IN_PLAN_TEMPLATE": "Priority absent from the plan's own table of contents and body (template customised by accountability status / grade span) -> NOT_APPLICABLE, documented.",
+    "EXPECTED_SECTION_MISSING": "Priority listed in the plan's table of contents but not located in the body -> not scored; flagged EXPECTED_SECTION_MISSING for human review (not N/A, not zero)."
+  },
+  "subcriterion_rules": {
+    "PER_PRIORITY": "all priorities",
+    "ATT_ONLY": "ATT priority only",
+    "SWD_ONLY": "SWD priority only",
+    "SIG_PRIORITY": "E09 SIG units only",
+    "WHOLE_PLAN": "E12 only"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "rubric_year": "2026-27",
+  "plan_year": "2025-26",
+  "rule": "Apply the SY 2026-27 rubric to SY 2025-26 plans; rubric references to SY 2026-27 / June 2027 are read as the plan's own year (SY 2025-26 / June 2026); plans are not penalised for own-year terminology or requirements that did not apply to them.",
+  "implemented_in": "utils/prompts.py CROSS_YEAR_NOTE (identical for all conditions)"
+}

@@ -1,0 +1,38 @@
+{
+  "frozen_at": "2026-12-14T18:55:02+00:00",
+  "wave": 3,
+  "model_id": "mistral-7b-v0.3",
+  "display_name": "Mistral 7B Instruct v0.3",
+  "ollama_tag": "mistral:7b-instruct-v0.3-q4_K_M",
+  "available": true,
+  "blocker": null,
+  "digest": "6577803aa9a036369e481d648a2baebb381ebc6e897f2bb9a766a2aa7bfbc1cf",
+  "size_bytes": 4372824384,
+  "family": "llama",
+  "parameter_size": "7.2B",
+  "quantization": "Q4_K_M",
+  "format": "gguf",
+  "native_context_length": 32768,
+  "template_sha256": "1ff5b64b61b9a63146475a24f70d3ca2fd6fdeec44247987163479968896fc0b",
+  "modelfile_parameters": "stop                           \"[INST]\"\nstop                           \"[/INST]\"",
+  "license_head": "Apache License",
+  "license_sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+  "capabilities": [
+    "completion",
+    "tools"
+  ],
+  "inference": {
+    "backend": "ollama",
+    "options": {
+      "temperature": 0,
+      "top_k": 1,
+      "repeat_penalty": 1.0,
+      "num_ctx": 8192
+    },
+    "num_predict_initial": 2048,
+    "min_reassess_predict": 1024,
+    "seed_rule": "int(eval_id[:8], 16) % 2**31",
+    "structured_output": "JSON Schema via Ollama `format`",
+    "determinism_note": "temperature 0 + top_k 1; not guaranteed bit-identical under concurrent batching"
+  }
+}

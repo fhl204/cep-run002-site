@@ -1,0 +1,107 @@
+{
+  "_about": "Run 3 scope: the original design (kept as designed) and dated updates to it. Read by the notebook (Stage 10R, into status.json setup) and by the website builders. Add an entry to 'updates' for every scope change; never edit 'original'.",
+  "original": {
+    "decided": "2026-12-15",
+    "sections": [
+      "E02",
+      "E03",
+      "E04",
+      "E07",
+      "E08"
+    ],
+    "section_names": {
+      "E02": "Root cause(s)",
+      "E03": "Priority need(s)",
+      "E04": "Needs assessment: overall",
+      "E07": "Key strategies",
+      "E08": "Action steps"
+    },
+    "priorities": [
+      "P1",
+      "ATT",
+      "SWD",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "units_per_plan": 35,
+    "schedule": [
+      {
+        "plans": 25,
+        "waves": [
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "plans": 50,
+        "waves": [
+          3,
+          2,
+          1
+        ],
+        "note": "adds plans 26-50"
+      }
+    ],
+    "models": 10,
+    "conditions": [
+      "M1A",
+      "M1B",
+      "M2A",
+      "M2B",
+      "M3A",
+      "M3B",
+      "M4A",
+      "M4B"
+    ],
+    "holdout_tests": "holdout-v1: 13 tests on a fictional plan, once per wave",
+    "planned_evaluations": 141440,
+    "estimated_hours": 205
+  },
+  "updates": [
+    {
+      "date": "2026-12-15",
+      "id": "U1",
+      "title": "Priorities 1-3 for now",
+      "change": "Units are rated for priorities 1, 2 and 3 only (15 units per plan instead of 35). Attendance and students-with-disabilities ratings already made by Wave 3 (about 3,100) are kept in the store, outside the current scope, and are not used in the current results.",
+      "why": "Finish all ten models on 25 plans by Thursday 17 December."
+    },
+    {
+      "date": "2026-12-15",
+      "id": "U2",
+      "title": "25 plans on all 10 models first; the 50-plan step is deferred",
+      "change": "The plans 26-50 milestones (all 8 conditions) are not run for now.",
+      "why": "Complete the 25-plan comparison on every model before going deeper."
+    },
+    {
+      "date": "2026-12-15",
+      "id": "U3",
+      "title": "Breadth stage added",
+      "change": "After the 25-plan milestones, every model rates plans 1-100 of the nested sample in one condition (M2A: detailed rubric, score first) on the same sections and priorities. Ratings already made for plans 1-25 under M2A are reused (same evaluation key), so 75 new plans are rated.",
+      "why": "See how the models behave across many more plans, as in Run 2's 25-plan breadth check."
+    },
+    {
+      "date": "2026-12-15",
+      "id": "U4",
+      "title": "Plan-by-plan order and site updates every 5 plans",
+      "change": "Within a milestone, units now run plan by plan (all sections and priorities of plan 1, then plan 2, ...) instead of priority by priority, so finished plans accumulate steadily. The public site is rebuilt and pushed after every 5 plans completed in a milestone and when a milestone completes.",
+      "why": "Show results on the site as they come in."
+    },
+    {
+      "date": "2026-12-15",
+      "id": "U5",
+      "title": "10 plans on all three waves first",
+      "change": "The 25-plan step is split: plans 1-10 run on Waves 3, 2 and 1 (each followed by its holdout tests), then plans 11-25 on Waves 3, 2 and 1, then the breadth stage. The total work is unchanged; all 10 models reach a complete 10-plan comparison about a day earlier.",
+      "why": "A complete 10-model checkpoint by Wednesday morning, with 25 plans still finished by Thursday morning."
+    },
+    {
+      "date": "2026-12-16",
+      "id": "U6",
+      "title": "Test-retest side pilot",
+      "change": "Plans 1-3 are asked a second time on all 10 models in all 8 conditions (3,600 ratings) with everything the same: same evaluation keys, so the same prompts, evidence, model versions, settings and seeds. It runs after the 10-plan stage on all waves, before plans 11-25, and stays outside the analysis set; its results are reported separately.",
+      "why": "A second measure of reliability: whether the same rating asked again returns the same answer (test-retest), beside the agreement between models and between ways of asking."
+    }
+  ]
+}

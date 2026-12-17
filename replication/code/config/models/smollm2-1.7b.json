@@ -1,0 +1,38 @@
+{
+  "frozen_at": "2026-12-14T18:55:02+00:00",
+  "wave": 1,
+  "model_id": "smollm2-1.7b",
+  "display_name": "SmolLM2 1.7B Instruct",
+  "ollama_tag": "smollm2:1.7b-instruct-q4_K_M",
+  "available": true,
+  "blocker": null,
+  "digest": "8ea75f835db9a9b29bb19d2740ea8217e3027e687e5f66b42fd44ff9cbaa4cb9",
+  "size_bytes": 1055623415,
+  "family": "llama",
+  "parameter_size": "1.7B",
+  "quantization": "Q4_K_M",
+  "format": "gguf",
+  "native_context_length": 8192,
+  "template_sha256": "dfebd0343bdd30da9bcbc152d57d9dad916eaecc9c63a09093fb45a1421fcbe6",
+  "modelfile_parameters": "stop                           \"<|im_start|>\"\nstop                           \"<|im_end|>\"",
+  "license_head": "Apache License",
+  "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+  "capabilities": [
+    "completion",
+    "tools"
+  ],
+  "inference": {
+    "backend": "ollama",
+    "options": {
+      "temperature": 0,
+      "top_k": 1,
+      "repeat_penalty": 1.0,
+      "num_ctx": 8192
+    },
+    "num_predict_initial": 2048,
+    "min_reassess_predict": 1024,
+    "seed_rule": "int(eval_id[:8], 16) % 2**31",
+    "structured_output": "JSON Schema via Ollama `format`",
+    "determinism_note": "temperature 0 + top_k 1; not guaranteed bit-identical under concurrent batching"
+  }
+}

@@ -1,0 +1,279 @@
+[
+  {
+    "run_id": "run002-v2_pilot",
+    "area": "Scoring prompt",
+    "issue": "Only 39.4% of scored Run-1 pilot evaluations put the 0-100 score inside the chosen level's band; models wrote score = level x 25 (e.g. Level 2 -> 50).",
+    "change": "Prompt v2 states that the score is not level x 25 and explains placement within the band; the decoder now enforces the band (one JSON Schema variant per level, score range = that level's band).",
+    "verification": "Pre-registered A/B on 8 non-pilot units x 2 models x 2 sequences (96 calls, outputs/cicp/band_ab_test_cycle2.csv): in-band 38% (v1 prompt) -> 56% (clarified) -> 100% (clarified + enforced); share at the band floor 6% -> 12% -> 12%, so enforcement adds no floor artefact; enforcement left every level unchanged vs the clarified prompt, but the clarified wording alone changed 31% of levels vs v1 (prompt sensitivity, expect RQ answers to move).",
+    "protocol": "changed (prompt-v2, run002-v2)",
+    "affects": [
+      "RQ1",
+      "RQ2",
+      "RQ3",
+      "RQ4",
+      "RQ5",
+      "RQ6",
+      "RQ7",
+      "RQ8"
+    ],
+    "issue_short": "39% of scores fell outside the level's band (score = level x 25)",
+    "change_short": "Clarified band rule; decoder enforces band per level",
+    "verification_short": "A/B, 96 calls: in-band 38% -> 56% -> 100%; levels unchanged by enforcement"
+  },
+  {
+    "run_id": "run002-v2_pilot",
+    "area": "Missing scores (no-score policy)",
+    "issue": "Run 1 left 2 of 800 evaluations unscored (JSON cut off at the output-token limit) with no second chance; an abstention option was drafted for unassessable excerpts, but the user directed that a score should be missing only when the response is clearly invalid.",
+    "change": "Models may not abstain (schema requires a level and a banded score). An invalid response gets one format-repair request (fresh prompt + concise-format reminder, up to 1.5x output tokens), distinct from technical retries and confidence reassessment; only a response still invalid after it is unscored, never zero-filled. Repaired and still-invalid counts are tabulated per model and condition.",
+    "verification": "Unit tests: truncated-then-valid response is scored with FORMAT_REPAIRED and the repaired answer used as the initial answer; persistently invalid response stays unscored with one repair and no reassessment; A6 recounts unscored evaluations from raw records.",
+    "protocol": "changed (prompt-v2 repair prompt, max_format_repairs=1, run002-v2)",
+    "affects": [
+      "RQ5",
+      "RQ6",
+      "RQ7"
+    ],
+    "issue_short": "2/800 unscored (JSON cut off); no second chance",
+    "change_short": "No model abstention; one format-repair request before 'no score'",
+    "verification_short": "Unit tests; A6 recount"
+  },
+  {
+    "run_id": "run002-v2_pilot",
+    "area": "Quotation verification",
+    "issue": "An independent re-check found 247 Run-1 quotations that are verbatim in the PDF's native text but were judged non-matched because only the layout reading was searched.",
+    "change": "Extraction v1.3 keeps the native text; validator v2/v3 matches against both readings and records which one matched.",
+    "verification": "Accuracy check A2 (PyMuPDF native text, order-free containment): pipeline agreement 95.8% on 120 Run-1 quotations, 5 pipeline false negatives, 0 false positives.",
+    "protocol": "changed (extract-v1.3, validate-v3)",
+    "affects": [
+      "RQ4",
+      "RQ6",
+      "RQ7",
+      "RQ9"
+    ],
+    "issue_short": "247 real quotations missed (layout text only)",
+    "change_short": "Match against layout and native PDF text",
+    "verification_short": "A2: 95.8% agreement, 0 false positives"
+  },
+  {
+    "run_id": "run002-v2_pilot",
+    "area": "Unscored evaluations",
+    "issue": "The workbook listed statuses but not why an evaluation had no score (user request).",
+    "change": "Workbook sheets Unscored_By_Model, Unscored_By_Condition, Unscored_Detail with plain-language summaries; same account in the completion report.",
+    "verification": "Unit test of counts and wording; accuracy check A6 recounts from raw records (Run-1: 0 mismatches over 4 models).",
+    "protocol": "unchanged (reporting)",
+    "affects": [],
+    "issue_short": "Workbook gave no reasons for missing scores",
+    "change_short": "3 workbook sheets + plain-language summaries",
+    "verification_short": "Unit test; A6: 0 mismatches"
+  },
+  {
+    "run_id": "run002-v2_pilot",
+    "area": "Validity evidence",
+    "issue": "Planted-defect fixture results were computed in Run 1 but never reported; models detected only 26 of 96 degradations (27.1%).",
+    "change": "Fixture sensitivity added to key facts, workbook (Fixture_Sensitivity, Fixture_Detail) and RQ9.",
+    "verification": "Counts reconciled against model_fixture_results CSV (A5).",
+    "protocol": "unchanged (reporting)",
+    "affects": [
+      "RQ9"
+    ],
+    "issue_short": "Planted-defect results unreported (26/96 detected)",
+    "change_short": "Reported in workbook and RQ9",
+    "verification_short": "Reconciled with fixture CSV (A5)"
+  },
+  {
+    "run_id": "run002-v2_pilot",
+    "area": "Pipeline robustness",
+    "issue": "Run 1 stopped before the reports: PATHS['reports'] was missing, and the root-cause share averaged YES/NO strings (synthetic tests used booleans).",
+    "change": "Added the reports path; root-cause share = share of YES; real-data baseline bundle added to the cycle.",
+    "verification": "Cycle-1 report bundle regenerated from the Run-1 pilot store (800 evaluations, 15 figures); 20 unit tests pass.",
+    "protocol": "unchanged (reporting)",
+    "affects": [],
+    "issue_short": "Run stopped before reports; string mean bug",
+    "change_short": "Fixed path key and YES share",
+    "verification_short": "Real-data bundle rebuilt; tests pass"
+  },
+  {
+    "run_id": "run002-v2_pilot",
+    "area": "Accuracy checks",
+    "issue": "Run-1 numbers were computed by one code path only.",
+    "change": "Six independent re-computations (counts, quotations vs native PDF text, kappa via scikit-learn, workbook reconciliation, fixtures, unscored accounting).",
+    "verification": "Run-1 pilot: 6/6 pass.",
+    "protocol": "unchanged (verification)",
+    "affects": [],
+    "issue_short": "Numbers computed by one code path",
+    "change_short": "Six independent recomputations",
+    "verification_short": "Run 1: 6/6 pass"
+  },
+  {
+    "run_id": "run002-v2_pilot",
+    "area": "Open finding (no fix)",
+    "issue": "Confidence is nearly always 90-100, so reassessment rarely triggers (22 of 800 Run-1 evaluations ended below threshold).",
+    "change": "None: this is a property of the method under study (RQ5), reported rather than tuned away.",
+    "verification": "Tracked in RQ5 metrics each cycle.",
+    "protocol": "unchanged",
+    "affects": [],
+    "issue_short": "Confidence 90-100 almost always; reassessment rare",
+    "change_short": "None (studied, not tuned)",
+    "verification_short": "Tracked in RQ5"
+  },
+  {
+    "run_id": "run002-v2_pilot",
+    "area": "Run scope (deadline)",
+    "issue": "A hard two-hour deadline left no time for production (25/50/100 plans) or Waves 2-3; Waves 2-3 use models 2.5-5x larger, so they are slower per evaluation, not faster.",
+    "change": "Cycle 2 runs the Wave 1 pilot only (2 plans x 4 models x 8 conditions); the workbook and deck are built from the pilot store and open with an explicit 'pilot evidence' statement; planted-defect fixtures were not re-run and Run-1 fixture results are reused with their version label.",
+    "verification": "End-to-end dry run of the pilot-basis path on Run-1 data: deck 11 slides; reports state finalised vs planned keys for the pilot units.",
+    "protocol": "unchanged (scope only)",
+    "affects": [],
+    "issue_short": "No time for production or Waves 2-3 before the deadline",
+    "change_short": "Wave 1 pilot only; reports labelled as pilot evidence; fixtures reused (labelled)",
+    "verification_short": "Dry run: 11-slide deck"
+  },
+  {
+    "run_id": "run002-v2_pilot",
+    "area": "Evidence source (side pilot)",
+    "issue": "A structured answers database (cep_answers.sqlite) might give cleaner, labelled evidence for E01-E03 than PDF extraction.",
+    "change": "Side pilot (not part of the main protocol): same units, models, method M2 and both orders, evidence from the database vs from the PDF; quotations from both arms verified against the same PDF text. Database opened read-only.",
+    "verification": "No-model completeness scan of all 49 schools in the database: median 53-54% of the PDF's field words; 60 of 343 priority sections empty; adds column labels but no text the PDF lacks. Model comparison in outputs/db_pilot/.",
+    "protocol": "unchanged (side pilot, separate store and version run002-v2-dbpilot)",
+    "affects": [],
+    "issue_short": "Could the answers database replace PDF text for E01-E03?",
+    "change_short": "Side pilot: database vs PDF evidence, same units and models",
+    "verification_short": "Database holds ~half the PDF text; model comparison in outputs/db_pilot/"
+  },
+  {
+    "run_id": "run002-v2_pilot",
+    "area": "Breadth check",
+    "issue": "The pilot covers only 2 plans (about 12 of ~71 rubric units each), so it cannot show whether model disagreement holds across plans.",
+    "change": "Added a time-capped breadth check: the first 25 plans of the nested sample, one condition (M2, score first), 4 representative units per plan (E02 P1, E05 P1, E10 attendance, E12), the 4 Wave 1 models; same evaluation keys as production, stored separately (outputs/breadth/).",
+    "verification": "Analysis code tested on existing records before the run; results in outputs/breadth/breadth_results.xlsx.",
+    "protocol": "unchanged (subset of the production design)",
+    "affects": [
+      "RQ1",
+      "RQ8"
+    ],
+    "issue_short": "2 pilot plans cannot show whether disagreement holds across plans",
+    "change_short": "Breadth check: 25 plans x 4 units x 4 models, one condition",
+    "verification_short": "Analysis tested before run"
+  },
+  {
+    "run_id": "run002-v2_pilot",
+    "area": "Quotation re-check (A2)",
+    "issue": "Run-2 accuracy check A2 agreed with the pipeline on 90% of 120 sampled quotations (bar 95%). Of 12 disagreements: 6 quotes verbatim except spacing or punctuation (e.g. 'ofstudents', a stray apostrophe, trailing '**', a word cut off) that the pipeline marked NEAR_MATCH; 2 found only in the layout reading; 1 correctly rejected (model appended Chinese characters); 3 check artefacts (packet markup quoted, a quote of dashes).",
+    "change": "Fixed the check artefacts only (strip packet markup, skip quotes with under 12 letters/digits, non-Latin letters never verbatim); bar unchanged. The pipeline's strictness is reported, not patched mid-cycle: F7 now gives strict and lenient (spacing/punctuation-insensitive) quotation rates. Matcher normalisation is a cycle-3 item.",
+    "verification": "After the fix: Run 1 95.8% (pass, unchanged); Run 2 93.2% (fail, reported as is). All other checks pass (5/6).",
+    "protocol": "unchanged (check code only)",
+    "affects": [
+      "RQ6"
+    ],
+    "issue_short": "A2 quote re-check 90% (<95%): pipeline too strict on spacing/punctuation",
+    "change_short": "Check artefacts fixed; strict + lenient quote rates reported; matcher fix deferred",
+    "verification_short": "Run 1 95.8% pass; Run 2 93.2% fail (reported)"
+  },
+  {
+    "run_id": "run003",
+    "area": "Scope (focused sections)",
+    "issue": "Runs 1-2 spread effort over 12 elements on 2 plans; the user asked to focus on needs analysis, key strategies and action steps.",
+    "issue_short": "Effort spread too thin for depth",
+    "change": "Run 3 rates E02, E03, E04, E07, E08 for all 7 priorities (35 units per plan) on 25 then 50 plans, Waves 3 -> 2 -> 1, all 8 conditions; units run P1, ATT, SWD, P2-P5 so a narrower scope never wastes work.",
+    "change_short": "Five sections, all priorities, waves 3->2->1, 25 then 50 plans",
+    "verification": "1,750 focus units in 50 plans, all APPLICABLE; milestone planning and priority order unit-tested.",
+    "verification_short": "Units counted; tests pass",
+    "protocol": "scope (logged in run3_scope_history); new experiment version run003",
+    "affects": "results"
+  },
+  {
+    "run_id": "run003",
+    "area": "Holdout tests (omitted / conflicting evidence)",
+    "issue": "The user wanted to see how models respond to omitted or conflicting evidence on the focus sections.",
+    "issue_short": "No test of omitted/conflicting evidence on focus sections",
+    "change": "holdout-v1: fictional base plan + 13 one-change variants (6 omitted, 5 conflicting, 2 formatting controls), expected direction fixed in code; run per wave with all 8 conditions; PASS/PARTIAL/FAIL/NOT_EVALUABLE scored against the base rating.",
+    "change_short": "13 holdout tests per wave",
+    "verification": "All 18 holdout units scorable; scoring rules unit-tested.",
+    "verification_short": "Scorable; rules tested",
+    "protocol": "new measure (Run 1-2 fixtures unchanged)",
+    "affects": "validity evidence"
+  },
+  {
+    "run_id": "run003",
+    "area": "Protocol and evidence",
+    "issue": "Run 3 must be comparable with Run 2 and must not mix stores.",
+    "issue_short": "Comparability",
+    "change": "New version run003 with prompts, rubric blocks, validation, decoding and evidence configuration identical to run002-v2; tokenizer calibration reused from run002-v2 so extracts are identical.",
+    "change_short": "Same prompts and extracts as Run 2",
+    "verification": "Evidence configuration hash identical (04ae06593d3e08c2); QA checks evidence_config_same_as_run2 and all_records_this_protocol.",
+    "verification_short": "Hashes match",
+    "protocol": "version string only",
+    "affects": "none"
+  },
+  {
+    "run_id": "run003",
+    "area": "Documented outputs and master database",
+    "issue": "The user asked for scores with rationale, prompts, parameters, extracts, nuances, runtime and held-out reasons per row, in a master database with visuals.",
+    "issue_short": "Results were spread over several files",
+    "change": "Documented rows (utils/run003.py), workbook outputs/run003/run003_results.xlsx, master SQLite outputs/master/cep_master.sqlite (all runs, prompts, extracts, parameters, models, milestones, contrasts, agreement, changes), seven figures; rebuilt after every milestone.",
+    "change_short": "Documented rows, master DB, figures",
+    "verification": "Built and read back on Run 2 pilot data; figures inspected; nuance wording unit-tested.",
+    "verification_short": "Built on real data",
+    "protocol": "none",
+    "affects": "reporting"
+  },
+  {
+    "run_id": "run003",
+    "area": "Live status and notebook execution",
+    "issue": "The user asked for a website status tab (setup, planned, remaining, ETA, runtime, scores, progress bars) and for the notebook to run the experiments reproducibly.",
+    "issue_short": "Long runs were invisible until finished",
+    "change": "status.json written at most once a minute (no school codes or plan text) and rendered by the website's Status tab; notebook Stage 10R added; builder moved to scripts/build_notebook.py; scripts/run3_driver.sh runs one milestone per notebook execution.",
+    "change_short": "Status tab, Stage 10R, driver",
+    "verification": "Status privacy unit-tested; notebook rebuilt and parsed; smoke run end to end.",
+    "verification_short": "Smoke run",
+    "protocol": "none",
+    "affects": "reporting"
+  },
+  {
+    "run_id": "run003",
+    "area": "Scope updates U1-U4 (original design kept)",
+    "issue": "To finish all ten models on 25 plans by Thursday 17 December and show results as they come in, the user narrowed the priorities, deferred the 50-plan step, asked for a breadth run, and asked for site updates every 5 plans.",
+    "issue_short": "Original scope too long for the Thursday target",
+    "change": "U1 priorities 1-3; U2 plans 26-50 deferred; U3 breadth stage (plans 1-100, M2A, all 10 models, 8-condition ratings reused); U4 plan-by-plan order and site pushed every 5 finished plans. Recorded as dated updates in config/run3_scope.json; the original design is unchanged.",
+    "change_short": "Priorities 1-3, 25 plans x 10 models, breadth 100 plans",
+    "verification": "Protocol hash unchanged at each restart; smoke run with a breadth milestone (3 reused, 3 run), QA all true; plan-major order unit-tested.",
+    "verification_short": "Smoke run, QA, tests",
+    "protocol": "none (scope only; same prompts, keys and decoding)",
+    "affects": "scope and reporting"
+  },
+  {
+    "run_id": "run003",
+    "verification_short": "Smoke run, QA, tests",
+    "protocol": "none (scope only; same prompts, keys and decoding)",
+    "affects": "scope and reporting",
+    "area": "Scope update U5 and the notebook as control center",
+    "issue": "The user wanted a complete 10-model comparison sooner, and wanted the site, the master database and the results to be updated through the notebook during each milestone, not only at its end.",
+    "issue_short": "10-model checkpoint later than wanted; results only at milestone ends",
+    "change": "U5: plans 1-10 on Waves 3, 2, 1 first (holdout tests after each), then plans 11-25, then breadth; same total work. The notebook refreshes the master database, figures and workbook at the start of each execution and after every 5 finished plans, then pushes the site; status.json records which plans' results are published.",
+    "change_short": "10 plans on all waves first; database and site refreshed every 5 plans from the notebook",
+    "verification": "Smoke run (refresh after each plan, QA all true); protocol hash unchanged at restart; S010-W3 reused 1,441 of 3,600 ratings; site dry run built and passed the privacy scan."
+  },
+  {
+    "run_id": "run003",
+    "protocol": "none (scope only; same prompts, keys and decoding)",
+    "affects": "scope and reporting",
+    "area": "Scope update U6: test-retest side pilot",
+    "issue": "Reliability was measured between models and between ways of asking, and only partly within a model (identical M3/M4 first prompts). The user asked whether a second run with everything the same returns the same results.",
+    "issue_short": "No full test-retest measure",
+    "change": "Plans 1-3 (45 units) are asked again on all 10 models in all 8 conditions (3,600 ratings) under the same evaluation keys, as notebook milestones RT003-W3/W2/W1 after the 10-plan stage, through the same GPU gate; separate store and run label (run003 retest), outside the analysis set. utils/retest.py pairs each repeat with its original and reports same level, weighted kappa, word-for-word first answers, confidence and reassessments by model and condition; the notebook and status site report it.",
+    "change_short": "3,600-rating test-retest side pilot after the 10-plan stage; outside the analysis set",
+    "verification": "Identical-input check: 1,592 of 1,592 existing originals have the same prompt hash and evidence packet; milestone order and counts checked on the real manifest (46,440 -> 50,040 planned); notebook builds and all code cells compile; status page builds with the new kind (script passes node --check); 39 tests pass. A separate-process trial evicted a running model and was stopped with no ratings written.",
+    "verification_short": "Identical inputs, notebook build, site build, tests"
+  },
+  {
+    "run_id": "run003",
+    "protocol": "none (holdout scoring rule only; prompts, keys, test plans and holdout-v1 unchanged)",
+    "affects": "holdout test results and reporting",
+    "area": "Holdout scoring: contradiction flag must be new",
+    "issue": "A contradiction test passed when the variant rating flagged CONTRADICTORY_EVIDENCE, even if the rating of the unaltered base plan already carried that flag, so a pre-existing flag could count as detecting the planted contradiction.",
+    "issue_short": "Pre-existing contradiction flag could count as a pass",
+    "change": "utils/fixtures.py score_holdout_tests: for LOWER_OR_CONTRADICTION tests a flag passes only if the base rating (same element, model, method and sequence) did not carry it; a lower level still passes. New column base_flagged_contradiction; the detail notes 'contradiction already flagged in base'. Approved by the user on 2026-12-16.",
+    "change_short": "Contradiction flag counts only if new relative to the base rating",
+    "verification": "Old and new rules scored the 227 holdout comparisons in the 2026-12-16 15:14 snapshot identically (0 changed; 0 base and 0 variant ratings carry the flag); 3 unit tests in tests/test_holdout_contradiction.py; 42 tests pass.",
+    "verification_short": "0 of 227 holdout results change; 42 tests pass"
+  }
+]

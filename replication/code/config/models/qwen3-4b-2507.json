@@ -1,0 +1,39 @@
+{
+  "frozen_at": "2026-12-14T18:55:02+00:00",
+  "wave": 2,
+  "model_id": "qwen3-4b-2507",
+  "display_name": "Qwen3 4B Instruct 2507",
+  "ollama_tag": "qwen3:4b-instruct-2507-q4_K_M",
+  "available": true,
+  "blocker": null,
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "size_bytes": 2497293803,
+  "family": "qwen3",
+  "parameter_size": "4.0B",
+  "quantization": "Q4_K_M",
+  "format": "gguf",
+  "native_context_length": 262144,
+  "template_sha256": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+  "modelfile_parameters": "temperature                    0.7\ntop_k                          20\ntop_p                          0.8\nrepeat_penalty                 1\nstop                           \"<|im_start|>\"\nstop                           \"<|im_end|>\"",
+  "license_head": "Apache License",
+  "license_sha256": "d18a5cc71b84bc4af394a31116bd3932b42241de70c77d2b76d69a314ec8aa12",
+  "capabilities": [
+    "tools",
+    "thinking",
+    "completion"
+  ],
+  "inference": {
+    "backend": "ollama",
+    "options": {
+      "temperature": 0,
+      "top_k": 1,
+      "repeat_penalty": 1.0,
+      "num_ctx": 8192
+    },
+    "num_predict_initial": 2048,
+    "min_reassess_predict": 1024,
+    "seed_rule": "int(eval_id[:8], 16) % 2**31",
+    "structured_output": "JSON Schema via Ollama `format`",
+    "determinism_note": "temperature 0 + top_k 1; not guaranteed bit-identical under concurrent batching"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "frozen_at": "2026-12-14T18:55:02+00:00",
+  "wave": 1,
+  "model_id": "qwen2.5-1.5b",
+  "display_name": "Qwen2.5 1.5B Instruct",
+  "ollama_tag": "qwen2.5:1.5b-instruct-q4_K_M",
+  "available": true,
+  "blocker": null,
+  "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+  "size_bytes": 986061892,
+  "family": "qwen2",
+  "parameter_size": "1.5B",
+  "quantization": "Q4_K_M",
+  "format": "gguf",
+  "native_context_length": 32768,
+  "template_sha256": "eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175",
+  "modelfile_parameters": null,
+  "license_head": "Apache License",
+  "license_sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+  "capabilities": [
+    "completion",
+    "tools"
+  ],
+  "inference": {
+    "backend": "ollama",
+    "options": {
+      "temperature": 0,
+      "top_k": 1,
+      "repeat_penalty": 1.0,
+      "num_ctx": 8192
+    },
+    "num_predict_initial": 2048,
+    "min_reassess_predict": 1024,
+    "seed_rule": "int(eval_id[:8], 16) % 2**31",
+    "structured_output": "JSON Schema via Ollama `format`",
+    "determinism_note": "temperature 0 + top_k 1; not guaranteed bit-identical under concurrent batching"
+  }
+}

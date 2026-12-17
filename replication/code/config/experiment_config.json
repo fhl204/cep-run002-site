@@ -1,0 +1,186 @@
+{
+  "EXPERIMENT_VERSION": "run003",
+  "SEED": 42,
+  "SAMPLE_SIZES": [
+    25,
+    50,
+    100
+  ],
+  "ACTIVE_SAMPLE_SIZES": [
+    25,
+    50,
+    100
+  ],
+  "MODEL_WAVES": [
+    1,
+    2,
+    3
+  ],
+  "METHODS": [
+    "M1",
+    "M2",
+    "M3",
+    "M4"
+  ],
+  "SEQUENCES": [
+    "A",
+    "B"
+  ],
+  "CONFIDENCE_THRESHOLDS": {
+    "M3": 75,
+    "M4": 90
+  },
+  "MAX_REASSESSMENTS": 2,
+  "MAX_FORMAT_REPAIRS": 1,
+  "MAX_TECHNICAL_RETRIES": 2,
+  "REQUEST_TIMEOUT_S": 900,
+  "NUM_CTX": 8192,
+  "NUM_PREDICT": 2048,
+  "MIN_REASSESS_PREDICT": 1024,
+  "TEMPERATURE": 0,
+  "TOP_K": 1,
+  "PROMPT_TOKEN_TARGET": 5350,
+  "TEMPLATE_OVERHEAD_TOKENS": 60,
+  "CPT_SAFETY": 0.95,
+  "CPT_FALLBACK": 3.4,
+  "PARALLEL": true,
+  "MAX_MODEL_WORKERS": 4,
+  "SLOTS_PER_MODEL": 4,
+  "OLLAMA_URL": "http://127.0.0.1:11434",
+  "OLLAMA_SERVER_ENV": {
+    "OLLAMA_MAX_LOADED_MODELS": 4,
+    "OLLAMA_NUM_PARALLEL": 4,
+    "OLLAMA_FLASH_ATTENTION": 1,
+    "OLLAMA_KEEP_ALIVE": "30m",
+    "OLLAMA_HOST": "127.0.0.1:11434"
+  },
+  "PILOT_DOC_COUNT": 2,
+  "AUTO_ADVANCE_WAVES": true,
+  "CONTINUE_PAST_INCOMPLETE_WAVE": false,
+  "STOP_AFTER_WAVE": null,
+  "RESUME": true,
+  "CHECKPOINT_EVERY": 250,
+  "MAX_RUNTIME_HOURS": null,
+  "WAVE_TIME_BUDGET_HOURS": {},
+  "BOOTSTRAP_B": 1000,
+  "BOOTSTRAP_SEED": 20261214,
+  "SCORE_CONVENTION": "0-100 study convention: L1 0-24, L2 25-49, L3 50-74, L4 75-100 (not an official NYCPS scale)",
+  "MODEL_REGISTRY": [
+    {
+      "wave": 1,
+      "model_id": "qwen2.5-1.5b",
+      "display_name": "Qwen2.5 1.5B Instruct",
+      "ollama_tag": "qwen2.5:1.5b-instruct-q4_K_M"
+    },
+    {
+      "wave": 1,
+      "model_id": "smollm2-1.7b",
+      "display_name": "SmolLM2 1.7B Instruct",
+      "ollama_tag": "smollm2:1.7b-instruct-q4_K_M"
+    },
+    {
+      "wave": 1,
+      "model_id": "falcon3-1b",
+      "display_name": "Falcon3 1B Instruct",
+      "ollama_tag": "falcon3:1b-instruct-q4_K_M"
+    },
+    {
+      "wave": 1,
+      "model_id": "granite3.3-2b",
+      "display_name": "Granite 3.3 2B Instruct",
+      "ollama_tag": "granite3.3:2b"
+    },
+    {
+      "wave": 2,
+      "model_id": "qwen3-4b-2507",
+      "display_name": "Qwen3 4B Instruct 2507",
+      "ollama_tag": "qwen3:4b-instruct-2507-q4_K_M"
+    },
+    {
+      "wave": 2,
+      "model_id": "gemma3-4b",
+      "display_name": "Gemma 3 4B IT",
+      "ollama_tag": "gemma3:4b-it-q4_K_M"
+    },
+    {
+      "wave": 2,
+      "model_id": "phi4-mini",
+      "display_name": "Phi-4 Mini Instruct (3.8B)",
+      "ollama_tag": "phi4-mini:3.8b-q4_K_M"
+    },
+    {
+      "wave": 3,
+      "model_id": "qwen2.5-7b",
+      "display_name": "Qwen2.5 7B Instruct",
+      "ollama_tag": "qwen2.5:7b-instruct-q4_K_M"
+    },
+    {
+      "wave": 3,
+      "model_id": "granite3.3-8b",
+      "display_name": "Granite 3.3 8B Instruct",
+      "ollama_tag": "granite3.3:8b"
+    },
+    {
+      "wave": 3,
+      "model_id": "mistral-7b-v0.3",
+      "display_name": "Mistral 7B Instruct v0.3",
+      "ollama_tag": "mistral:7b-instruct-v0.3-q4_K_M"
+    }
+  ],
+  "RAW_PDF_DIR": "<RAW_CORPUS_DIR>",
+  "WORK_DIR": "<WORK_DIR>",
+  "RUN3": true,
+  "FOCUS_ELEMENTS": [
+    "E02",
+    "E03",
+    "E04",
+    "E07",
+    "E08"
+  ],
+  "FOCUS_PRIORITIES": [
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "RUN3_SCHEDULE": [
+    [
+      10,
+      [
+        3,
+        2,
+        1
+      ]
+    ],
+    [
+      25,
+      [
+        3,
+        2,
+        1
+      ]
+    ]
+  ],
+  "RUN3_BREADTH": {
+    "plans": 100,
+    "conditions": [
+      "M2A"
+    ],
+    "waves": [
+      3,
+      2,
+      1
+    ]
+  },
+  "RUN3_PUBLISH_EVERY_PLANS": 5,
+  "RUN3_PUSH_SITE": true,
+  "RUN3_OVERLAP": 3,
+  "RUN3_GPU_BUDGET": 3.0,
+  "RUN3_GPU_WEIGHT": {
+    "3": 1.0,
+    "2": 0.75,
+    "1": 0.75
+  },
+  "RUN3_HOLDOUT_TESTS": true,
+  "RUN3_SMOKE": false,
+  "CPT_FROM_VERSION": "run002-v2"
+}

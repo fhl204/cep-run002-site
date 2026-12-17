@@ -1,0 +1,194 @@
+{
+  "source_file": "original_rubric.pdf",
+  "sha256": "ae224db5e95dc4512fde943de60109216d437517dc894f08b15cdf47c233edc4",
+  "preamble": "NYC Comprehensive Education Plan (CEP) Rubric How to Use This Tool This rubric is designed to provide New York City school teams guidance when writing and reviewing Comprehensive Education Plans (CEPs). All CEPs must fulfil the NYCPS minimum expectations outlined in Level 2, in addition to regulatory requirements regarding needs assessment components and team participation. This guidance is designed to support Section 5: Continuous Improvement Planning and is meant to be used as a whole. Please see the NYCDOE 2026-27 CEP Reviewer Worksheet & Comment Bank for additional CEP reviewer information. This rubric is organized into three sections: 1. Needs Assessment 2. Annual Goals 3. Action Plan Because the CEP template has multiple priorities, teams should self-assess each priority to ensure it meets minimum expectations and identify opportunities for growth. In addition, the team should review the “Overall” section under Action Steps after the full plan has been written to assess the plan as a whole.",
+  "level_labels": {
+    "1": "Revision Required",
+    "2": "Meets Minimum Expectations",
+    "3": "Promising",
+    "4": "Advanced"
+  },
+  "criteria": {
+    "E01": {
+      "element_id": "E01",
+      "element_name": "Data Trends",
+      "source_label": "Data Trends",
+      "rubric_section": "Needs Assessment",
+      "pages": [
+        1
+      ],
+      "levels": {
+        "1": "The plan includes data but does not clearly identify a specific gap or provides broad data that has not been analyzed.",
+        "2": "The plan identifies a gap in performance from within a larger data set.",
+        "3": "The plan identifies a clear, measurable gap that exists across multiple data sets.",
+        "4": "The plan demonstrates deep analysis over time and groups, using multiple measures to surface nuanced patterns and inequities."
+      }
+    },
+    "E02": {
+      "element_id": "E02",
+      "element_name": "Root Cause",
+      "source_label": "Root Cause",
+      "rubric_section": "Needs Assessment",
+      "pages": [
+        1
+      ],
+      "levels": {
+        "1": "Root Cause(s) are vague, overly broad, or reflect factors largely outside the school’s control.",
+        "2": "The Root Cause(s) connect to the Data Trends and reflect factors within the school’s control contributing to the identified data gap.",
+        "3": "The Root Causes connect directly to narrow data points and provide a level of depth and specificity about factors within the school’s control that contribute to the data gap identified.",
+        "4": "The analysis uses multiple evidence sources to isolate specific, actionable causes aligned to the school’s unique context."
+      }
+    },
+    "E03": {
+      "element_id": "E03",
+      "element_name": "Priority Need",
+      "source_label": "Priority Need",
+      "rubric_section": "Needs Assessment",
+      "pages": [
+        2
+      ],
+      "levels": {
+        "1": "The Priority Need is missing, unclear, or not logically connected to the root cause.",
+        "2": "The Priority Need identifies actions within the school’s control to address the identified root cause.",
+        "3": "The Priority Need is specific, actionable, and tightly aligned with the root cause and data gap.",
+        "4": "The Priority Need represents a strategic, evidence-based shift likely to result in meaningful and sustainable improvement."
+      }
+    },
+    "E04": {
+      "element_id": "E04",
+      "element_name": "Needs Assessment: Overall",
+      "source_label": "Overall",
+      "rubric_section": "Needs Assessment",
+      "pages": [
+        2
+      ],
+      "levels": {
+        "1": "Components are disjointed or incomplete, lacking coherence or logical progression.",
+        "2": "There is a clear throughline between the Data Trends, the Root Cause(s), and the Priority Need.",
+        "3": "There is strong alignment and coherence across all components, with logic connecting the problem to the solution.",
+        "4": "The Needs Assessment and subsequent investigation into solutions to address narrow needs has yielded a compelling, evidence-informed theory of improvement with seamless integration of data, analysis, and strategy."
+      }
+    },
+    "E05": {
+      "element_id": "E05",
+      "element_name": "SMART Goals",
+      "source_label": "SMART Goals",
+      "rubric_section": "Annual Goals",
+      "pages": [
+        2
+      ],
+      "levels": {
+        "1": "Annual goal(s) are not aligned to Systemwide Priorities, do not appear to project improved student outcomes, or lack one or more elements of a SMART Goal.",
+        "2": "Annual goal(s) are specific, measurable, attainable, relevant and timely (SMART), aligned to Systemwide Priorities and lead to improved student outcomes.",
+        "3": "In addition to the Level 2 criteria, annual goals aim to reduce achievement gaps across subgroups and consider historical performance trends.",
+        "4": "In addition to the Level 3 criteria, annual goals reflect the needs of all students, including those in need of additional intervention to achieve proficiency. Annual goals also support accelerated student achievement over time."
+      }
+    },
+    "E06": {
+      "element_id": "E06",
+      "element_name": "Progress Targets & Key Performance Indicators (KPIs)",
+      "source_label": "Progress Targets & Key Performance Indicators (KPIs)",
+      "rubric_section": "Annual Goals",
+      "pages": [
+        2
+      ],
+      "levels": {
+        "1": "Targets are vague, misaligned to strategies, or not specific to the students served.",
+        "2": "Progress Targets and Key Performance Indicators clearly define the criteria for success and are informed by the students that will be in the school next year.",
+        "3": "There is close alignment between the Key Performance Indicators, the Data Trends identified and the Annual Goal. When specific skills or standards are being targeted, there is close alignment between KPIs and the Priority Needs identified.",
+        "4": "KPIs and targets identify narrow data points within larger data sets based on a thorough understanding of the students in the school next year. They are designed to reflect both short- and long-term success, disaggregated to monitor equity, and directly aligned with Root Causes, Key Strategies, and expected outcomes."
+      }
+    },
+    "E07": {
+      "element_id": "E07",
+      "element_name": "Key Strategies",
+      "source_label": "Key Strategies",
+      "rubric_section": "Action Steps",
+      "pages": [
+        3
+      ],
+      "levels": {
+        "1": "Key Strategies are vague, misaligned, not rooted in research or not clearly connected to the root cause or Priority Need.",
+        "2": "The school has identified narrow evidence-based Key Strategies aligned to the Root Cause(s).",
+        "3": "The Key Strategies indicate the team has a clear understanding of its needs and its next steps. Evidence-based Key Strategies lead to appropriate next steps for the school and are likely to impact student outcomes.",
+        "4": "Key Strategies are high leverage, rooted in strong research, contextually adapted, and clearly targeted to address Root Causes. Strategies reflect systemic thinking, coherence with schoolwide priorities, and potential for sustained impact on instructional quality and student achievement."
+      }
+    },
+    "E08": {
+      "element_id": "E08",
+      "element_name": "Action Steps",
+      "source_label": "Action Steps",
+      "rubric_section": "Action Steps",
+      "pages": [
+        3
+      ],
+      "levels": {
+        "1": "Action Steps are unclear, lack sequencing, emphasize compliance monitoring over skill development, or describe routine tasks rather than intentional, strategic efforts to increase staff’s capacity and support implementation.",
+        "2": "The Action Steps outlined link clearly to previous steps and describe a sequence for implementation that includes professional learning, instructional leadership structures, and student-facing supports.",
+        "3": "The Action Steps identify a clear vision for sequencing job-embedded professional learning and implementation across the year, showing how instructional leadership, teacher learning, and student supports connect to the Key Strategy.",
+        "4": "The Action Steps indicate that the team has a clear understanding of how to sequence and integrate instructional leadership, professional learning, and student-facing supports to build staff capacity and improve instructional practice over time."
+      }
+    },
+    "E09": {
+      "element_id": "E09",
+      "element_name": "SIG Expenditures for TSI, ATSI and CSI schools",
+      "source_label": "SIG Expenditures for TSI, ATSI and CSI schools",
+      "rubric_section": "Action Steps",
+      "pages": [
+        3
+      ],
+      "levels": {
+        "1": "SIG expenditures are missing, vague, or not connected to the Key Strategies or Action Plan.",
+        "2": "The plan identifies how SIG funds will be used and includes a clear description of activities aligned to the Key Strategies.",
+        "3": "SIG expenditures are clearly aligned to the Key Strategies and Action Steps and demonstrate a logical connection between funding, planned activities, and implementation.",
+        "4": "SIG expenditures are strategically aligned to the Key Strategies and Action Steps, demonstrating a coherent and purposeful use of funds to support implementation and improve student outcomes."
+      }
+    },
+    "E10": {
+      "element_id": "E10",
+      "element_name": "Implementation Monitoring",
+      "source_label": "Implementation Monitoring",
+      "rubric_section": "Action Steps",
+      "pages": [
+        3,
+        4
+      ],
+      "levels": {
+        "1": "There is no clear monitoring system. Tools or timelines for tracking progress are missing or misaligned to the rest of the plan.",
+        "2": "The plan outlines the primary structures to monitor implementation of Key Strategies and Action Steps and the specific data/evidence that will be collected and used to determine progress.",
+        "3": "The data and evidence identified would serve as a reasonable indication of progress with this Priority at the points in time identified. The monitoring plans for implementation go beyond compliance and focus on ongoing shifts to practice that lead to changes in student outcomes.",
+        "4": "Monitoring plans are robust and ongoing, include multiple evidence sources, specific timelines, and clear roles for accountability. Structures are designed to adjust implementation based on real-time data, with built-in feedback loops to refine strategies and supports."
+      }
+    },
+    "E11": {
+      "element_id": "E11",
+      "element_name": "Family & Community Engagement",
+      "source_label": "Family & Community Engagement",
+      "rubric_section": "Action Steps",
+      "pages": [
+        4
+      ],
+      "levels": {
+        "1": "Family and community engagement strategies are missing, unclear, or not connected to the implementation of the action plan.",
+        "2": "The plan identifies specific strategies or activities to support and engage families and the community in the implementation of the action plan, including identified partners where applicable.",
+        "3": "The strategies for family and community engagement are clearly connected to the Key Strategies and Action Steps and demonstrate ongoing opportunities for participation and collaboration.",
+        "4": "Family and community engagement strategies are strategic and well-integrated into the action plan, reflecting strong partnerships, consistent engagement, and meaningful contribution to implementation and student outcomes."
+      }
+    },
+    "E12": {
+      "element_id": "E12",
+      "element_name": "Action Steps: Overall",
+      "source_label": "Overall",
+      "rubric_section": "Action Steps",
+      "pages": [
+        4
+      ],
+      "levels": {
+        "1": "The plan lacks coherence, feasibility, or connection to the school’s context, suggesting the plan is unlikely to be effectively implemented or sustained.",
+        "2": "The plan considers the school’s climate and capacity for change, as it proposes realistic yet achievable goals, utilizes resources effectively, and ensures that staff possess the necessary time, tools, and support for successful implementation.",
+        "3": "The team has been thoughtful about what it is preparing to do next year and has tried to avoid doing more than it can reasonably do. The team has considered how anything that is new, being expanded, or refined may result in less attention toward existing initiatives, and there is consensus around what the school will sunset to account for this.",
+        "4": "Taken as a whole, the plan describes a clear pathway to improvement that: • instills confidence that implementation will lead to tangible and positive change; • inspires belief that improvement is both necessary and achievable; • reflects a commitment to continuous learning and adaptation in response to real-world conditions and reflection."
+      }
+    }
+  }
+}
