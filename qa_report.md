@@ -257,10 +257,10 @@ Automatic checks of structure only: each section opens with an overview that nam
 | next | point first, clear sentences | PASS | Before any real use, every model rating should be treated as a draft. … |
 | next | point first, clear sentences | PASS | Update · 15 Dec 2026 Run 3 has started with a focused design, and its … |
 | next | point first, clear sentences | PASS | The schedule now runs in stages (status of Thu 17 Dec, 04:12). Models … |
-| next | point first, clear sentences | PASS | Run 3 has done 14,986 of its 50,040 planned ratings; progress and resu… |
+| next | point first, clear sentences | PASS | Run 3 has done 14,993 of its 50,040 planned ratings; progress and resu… |
 | next | point first, clear sentences | PASS | Update · 16 Dec 2026 Run 3 has started with a focused design, and its … |
 | next | point first, clear sentences | PASS | The schedule now runs in stages (status of Thu 17 Dec, 04:12). Models … |
-| next | point first, clear sentences | PASS | Run 3 has done 14,986 of its 50,040 planned ratings; progress and resu… |
+| next | point first, clear sentences | PASS | Run 3 has done 14,993 of its 50,040 planned ratings; progress and resu… |
 | run3 | point first, clear sentences | PASS | Run 3 is running now, so every number in this section is partial and p… |
 | run3 | point first, clear sentences | PASS | The design below was set on 15 Dec 2026 and is kept as it was set. Cha… |
 | run3 | point first, clear sentences | PASS | Update · 15 Dec 2026 The Run 3 scope changed as listed here; the desig… |
@@ -296,7 +296,7 @@ Automatic checks of structure only: each section opens with an overview that nam
 | run3 | point first, clear sentences | PASS | The table gives the average level per plan section, so you can see whi… |
 | run3 | point first, clear sentences | PASS | The next table gives the average level for each way of asking, on the … |
 | run3 | point first, clear sentences | PASS | The last table pairs the same model on the same unit, asked two ways, … |
-| run3 | point first, clear sentences | PASS | Held out, by reason: none. 1,568 more ratings belong to plans that are… |
+| run3 | point first, clear sentences | PASS | Held out, by reason: none. 1,571 more ratings belong to plans that are… |
 | run3 | point first, clear sentences | PASS | Each holdout test changes one thing in a fictional plan and checks whe… |
 | run3 | point first, clear sentences | PASS | The breadth stage (update U3) asks whether the models agree across man… |
 | run3 | point first, clear sentences | PASS | The first table gives each model’s average level across these plans, f… |
