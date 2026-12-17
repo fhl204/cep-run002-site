@@ -1,6 +1,6 @@
 # QA report: structure and cohesion
 
-Generated 2026-12-17 03:45 by `site/build_site.py`. 396 of 396 checks pass.
+Generated 2026-12-17 04:12 by `site/build_site.py`. 396 of 396 checks pass.
 
 Automatic checks of structure only: each section opens with an overview that names its story thread (consistency, real evidence, safe use); each paragraph states its point in a short opening sentence; every chart has a reading guide; sections end with a bridge to the next. They cannot judge meaning, so a human read-through is still needed.
 
@@ -256,11 +256,11 @@ Automatic checks of structure only: each section opens with an overview that nam
 | next | point first, clear sentences | PASS | Human scores are the only way to test accuracy rather than agreement. … |
 | next | point first, clear sentences | PASS | Before any real use, every model rating should be treated as a draft. … |
 | next | point first, clear sentences | PASS | Update · 15 Dec 2026 Run 3 has started with a focused design, and its … |
-| next | point first, clear sentences | PASS | The schedule now runs in stages (status of Thu 17 Dec, 03:45). Models … |
-| next | point first, clear sentences | PASS | Run 3 has done 14,771 of its 50,040 planned ratings; progress and resu… |
+| next | point first, clear sentences | PASS | The schedule now runs in stages (status of Thu 17 Dec, 04:12). Models … |
+| next | point first, clear sentences | PASS | Run 3 has done 14,986 of its 50,040 planned ratings; progress and resu… |
 | next | point first, clear sentences | PASS | Update · 16 Dec 2026 Run 3 has started with a focused design, and its … |
-| next | point first, clear sentences | PASS | The schedule now runs in stages (status of Thu 17 Dec, 03:45). Models … |
-| next | point first, clear sentences | PASS | Run 3 has done 14,771 of its 50,040 planned ratings; progress and resu… |
+| next | point first, clear sentences | PASS | The schedule now runs in stages (status of Thu 17 Dec, 04:12). Models … |
+| next | point first, clear sentences | PASS | Run 3 has done 14,986 of its 50,040 planned ratings; progress and resu… |
 | run3 | point first, clear sentences | PASS | Run 3 is running now, so every number in this section is partial and p… |
 | run3 | point first, clear sentences | PASS | The design below was set on 15 Dec 2026 and is kept as it was set. Cha… |
 | run3 | point first, clear sentences | PASS | Update · 15 Dec 2026 The Run 3 scope changed as listed here; the desig… |
@@ -271,7 +271,7 @@ Automatic checks of structure only: each section opens with an overview that nam
 | run3 | point first, clear sentences | PASS | These results are preliminary and will move as more plans finish: each… |
 | run3 | point first, clear sentences | PASS | Each model’s average level on the four-level rubric, over the finished… |
 | run3 | point first, clear sentences | PASS | A longer bar means a more generous model; the small text gives how man… |
-| run3 | point first, clear sentences | PASS | The most generous model averages 3.41 and the strictest 2.03; that gap… |
+| run3 | point first, clear sentences | PASS | The most generous model averages 3.39 and the strictest 2.04; that gap… |
 | run3 | point first, clear sentences | PASS | The table gives the average level per plan section, so you can see whi… |
 | run3 | point first, clear sentences | PASS | The next table gives the average level for each way of asking, on the … |
 | run3 | point first, clear sentences | PASS | The last table pairs the same model on the same unit, asked two ways, … |
@@ -285,18 +285,18 @@ Automatic checks of structure only: each section opens with an overview that nam
 | run3 | point first, clear sentences | PASS | Held out, by reason: none. 0 more ratings belong to plans that are sti… |
 | run3 | point first, clear sentences | PASS | Each model’s average level on the four-level rubric, over the finished… |
 | run3 | point first, clear sentences | PASS | A longer bar means a more generous model; the small text gives how man… |
-| run3 | point first, clear sentences | PASS | The most generous model averages 2.44 and the strictest 2.12; that gap… |
+| run3 | point first, clear sentences | PASS | The most generous model averages 2.44 and the strictest 2.11; that gap… |
 | run3 | point first, clear sentences | PASS | The table gives the average level per plan section, so you can see whi… |
 | run3 | point first, clear sentences | PASS | The next table gives the average level for each way of asking, on the … |
 | run3 | point first, clear sentences | PASS | The last table pairs the same model on the same unit, asked two ways, … |
-| run3 | point first, clear sentences | PASS | Held out, by reason: none. 271 more ratings belong to plans that are s… |
+| run3 | point first, clear sentences | PASS | Held out, by reason: none. 0 more ratings belong to plans that are sti… |
 | run3 | point first, clear sentences | PASS | Each model’s average level on the four-level rubric, over the finished… |
 | run3 | point first, clear sentences | PASS | A longer bar means a more generous model; the small text gives how man… |
-| run3 | point first, clear sentences | PASS | The most generous model averages 3.41 and the strictest 2.14; that gap… |
+| run3 | point first, clear sentences | PASS | The most generous model averages 3.39 and the strictest 2.16; that gap… |
 | run3 | point first, clear sentences | PASS | The table gives the average level per plan section, so you can see whi… |
 | run3 | point first, clear sentences | PASS | The next table gives the average level for each way of asking, on the … |
 | run3 | point first, clear sentences | PASS | The last table pairs the same model on the same unit, asked two ways, … |
-| run3 | point first, clear sentences | PASS | Held out, by reason: none. 1,922 more ratings belong to plans that are… |
+| run3 | point first, clear sentences | PASS | Held out, by reason: none. 1,568 more ratings belong to plans that are… |
 | run3 | point first, clear sentences | PASS | Each holdout test changes one thing in a fictional plan and checks whe… |
 | run3 | point first, clear sentences | PASS | The breadth stage (update U3) asks whether the models agree across man… |
 | run3 | point first, clear sentences | PASS | The first table gives each model’s average level across these plans, f… |
@@ -367,5 +367,5 @@ Automatic checks of structure only: each section opens with an overview that nam
 | pipeline | point first, clear sentences | PASS | Update · 15 Dec 2026 Run 3 runs a smaller scope first, so these full-d… |
 | pipeline | point first, clear sentences | PASS | Run 3 now times the bigger models on this laptop, with several request… |
 | pipeline | point first, clear sentences | PASS | Its current scope plans 50,040 ratings. At today's speeds, the steps l… |
-| pipeline | point first, clear sentences | PASS | The schedule now runs in stages (status of Thu 17 Dec, 03:45). Models … |
+| pipeline | point first, clear sentences | PASS | The schedule now runs in stages (status of Thu 17 Dec, 04:12). Models … |
 
