@@ -1,6 +1,6 @@
 # QA report: structure and cohesion
 
-Generated 2026-12-18 12:42 by `site/build_site.py`. 268 of 268 checks pass.
+Generated 2026-12-18 12:43 by `site/build_site.py`. 268 of 268 checks pass.
 
 Automatic checks of structure only: each section opens with an overview that names its story thread (consistency, real evidence, safe use); each paragraph states its point in a short opening sentence; every chart has a reading guide; sections end with a bridge to the next. They cannot judge meaning, so a human read-through is still needed.
 
@@ -106,7 +106,7 @@ Automatic checks of structure only: each section opens with an overview that nam
 | findings | point first, clear sentences | PASS | The three largest models agreed with each other more than the four sma… |
 | findings | point first, clear sentences | PASS | All three groups rated the same 10 plans, so the groups can be compare… |
 | findings | point first, clear sentences | PASS | Size is not the only difference between the groups. They hold differen… |
-| findings | point first, clear sentences | PASS | Root cause(s) rated lowest (average level 2.36) and priority need(s) h… |
+| findings | point first, clear sentences | PASS | Root causes rated lowest (average level 2.36) and priority needs highe… |
 | findings | point first, clear sentences | PASS | All five sections of a plan were rated by the same models in the same … |
 | findings | point first, clear sentences | PASS | A low average may reflect the rubric row and not the plans. Only human… |
 | findings | point first, clear sentences | PASS | These findings ask whether the same model gives the same level when on… |
@@ -213,7 +213,7 @@ Automatic checks of structure only: each section opens with an overview that nam
 | main study | point first, clear sentences | PASS | These changes were made before the main study started, so its ratings are not m… |
 | waves | point first, clear sentences | PASS | The three waves of models rated exactly the same 10 plans, so their co… |
 | waves | point first, clear sentences | PASS | The waves rated the same plans. Checked in the results database: all t… |
-| waves | point first, clear sentences | PASS | The models run in three Waves and model sizes by size, and each wave h… |
+| waves | point first, clear sentences | PASS | The models run in three waves by size, and each wave holds different m… |
 | waves | point first, clear sentences | PASS | The table sets the same measures side by side for each wave, on the sa… |
 | waves | point first, clear sentences | PASS | Each model’s average level on the four-level rubric, over the same 10 … |
 | waves | point first, clear sentences | PASS | A longer bar means the model rates plans higher. The label gives the w… |
