@@ -18,11 +18,11 @@ The PDFs used in the study are kept in a private archive and are available from 
 | `sample_fingerprints.csv` | One row per sampled plan, in draw order: selection order, school year, SHA-256 of the PDF, page count, sample membership (25, 50, 100), seed and candidate count. School codes, names and file names are removed. |
 | `code/utils/` | The pipeline modules. `sampling.py` holds the eligibility rules and the seeded draw. `pull_models.sh` pulls the Ollama models. |
 | `code/scripts/` | `build_notebook.py` writes the study notebook; `run3_driver.sh` runs it milestone by milestone. |
-| `code/site/run3.py` | Builds the Run 3 status page; plans appear under keyed code names (the key is kept locally and not published). |
+| `code/site/run3.py` | Builds the main-study status page; plans appear under keyed code names (the key is kept locally and not published). |
 | `code/tests/` | The test suite (synthetic fixtures only). |
 | `code/config/` | Study configuration, scope, change log, rubric checks and one file per model (Ollama tag and digest). |
 | `code/requirements.txt` | Pinned Python packages. |
-| `protocol/` | The frozen protocols for Run 3 (`run003`) and Run 2 (`run002-v2`), the frozen prompt specification, and the two rubrics in normalized JSON form. |
+| `protocol/` | The frozen protocols for the main study (`run003`) and Pilot 2, the frozen prompt specification, and the two rubrics in normalized JSON form. |
 | `MANIFEST.txt` | Size and SHA-256 of every file in this folder. |
 
 The normalized rubric files hold public NYCPS rubric wording plus the author's derived scoring guidance. The pipeline
@@ -66,7 +66,7 @@ order and every SHA-256 exactly (checked 16 December 2026).
 In `protocol/frozen_protocol_run003.json` and `protocol/frozen_protocol_run002-v2.json`, the list `core.sample_dbns`
 originally held the 100 school codes in draw order. Here it holds the selection orders 1 to 100 instead. The
 `methodology_hash` was computed over the original list of school codes, so it cannot be recomputed from the redacted
-file. A replicator who rebuilds the sample with the real codes reproduces the hash (`a593eef4040559d1` for Run 3).
+file. A replicator who rebuilds the sample with the real codes reproduces the hash (`a593eef4040559d1` for the main study).
 Nothing else in the protocols was changed, apart from an added `_replication_note` field. The pipeline compares only
 the three hashes, so the redacted files work in step 5.
 
@@ -90,5 +90,5 @@ Values in the code that pointed to the author's machine or named a school were r
 ## Not included
 
 Plan PDFs; extracted plan text, evidence packets, model responses and evaluation records; the sample manifest columns
-that name schools; the executed notebook; the Run 2 v1 protocol (superseded and not read by the code); the rubric
+that name schools; the executed notebook; the Pilot 1 protocol (superseded and not read by the code); the rubric
 source files.

@@ -141,6 +141,6 @@ Generated 2026-12-16 11:22 by `site/build_breadth_site.py`. 128 of 128 checks pa
 | next | point first, clear sentences | PASS | A model that gives almost every plan the same level should be flagged,… |
 | next | point first, clear sentences | PASS | This check used one way of asking; the full study runs all eight on 25… |
 | next | point first, clear sentences | PASS | Only blinded educator scores can show which model, if any, rates the w… |
-| next | point first, clear sentences | PASS | Update · 15 Dec 2026 Run 3 changes the plan in the last card: all ten … |
-| next | point first, clear sentences | PASS | Run 3’s preliminary results are in Section 7 of the main page .… |
+| next | point first, clear sentences | PASS | Update · 15 Dec 2026 The main study changes the plan in the last card: all ten … |
+| next | point first, clear sentences | PASS | The main study’s preliminary results are in Section 7 of the main page .… |
 | glossary | point first, clear sentences | PASS | Every technical term on this page is explained here in plain words, wi… |
