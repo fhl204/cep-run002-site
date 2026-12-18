@@ -1,6 +1,6 @@
 # QA report: structure and cohesion
 
-Generated 2026-12-18 12:43 by `site/build_site.py`. 268 of 268 checks pass.
+Generated 2026-12-18 13:19 by `site/build_site.py`. 268 of 268 checks pass.
 
 Automatic checks of structure only: each section opens with an overview that names its story thread (consistency, real evidence, safe use); each paragraph states its point in a short opening sentence; every chart has a reading guide; sections end with a bridge to the next. They cannot judge meaning, so a human read-through is still needed.
 
@@ -203,7 +203,7 @@ Automatic checks of structure only: each section opens with an overview that nam
 | main study | point first, clear sentences | PASS | This block pools the waves on the plans finished in all of them, so ev… |
 | main study | point first, clear sentences | PASS | The first table gives each model’s average level across these plans, f… |
 | main study | point first, clear sentences | PASS | The second table gives the average level per plan section.… |
-| main study | point first, clear sentences | PASS | 241 more ratings belong to plans that are still running and are left o… |
+| main study | point first, clear sentences | PASS | 244 more ratings belong to plans that are still running and are left o… |
 | main study | point first, clear sentences | PASS | The first table gives each model’s average level across these plans, f… |
 | main study | point first, clear sentences | PASS | The second table gives the average level per plan section.… |
 | main study | point first, clear sentences | PASS | 0 more ratings belong to plans that are still running and are left out… |
