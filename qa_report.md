@@ -1,6 +1,6 @@
 # QA report: structure and cohesion
 
-Generated 2026-12-18 13:19 by `site/build_site.py`. 268 of 268 checks pass.
+Generated 2026-12-19 05:16 by `site/build_site.py`. 275 of 275 checks pass.
 
 Automatic checks of structure only: each section opens with an overview that names its story thread (consistency, real evidence, safe use); each paragraph states its point in a short opening sentence; every chart has a reading guide; sections end with a bridge to the next. They cannot judge meaning, so a human read-through is still needed.
 
@@ -44,7 +44,7 @@ Automatic checks of structure only: each section opens with an overview that nam
 | main study | overview names its story thread(s) | PASS | Consistency, Real evidence, Safe use |
 | main study | overview opens with a clear point | PASS |  |
 | main study | each sub-heading is introduced by a paragraph | PASS |  |
-| main study | every chart has a reading guide (what / how / notice) | PASS | 4 charts, 4 guides |
+| main study | every chart has a reading guide (what / how / notice) | PASS | 5 charts, 5 guides |
 | main study | ends with a bridge to the next section | PASS |  |
 | waves | starts with an overview paragraph | PASS |  |
 | waves | overview names its story thread(s) | PASS | Consistency, Real evidence |
@@ -77,7 +77,7 @@ Automatic checks of structure only: each section opens with an overview that nam
 | glossary | every chart has a reading guide (what / how / notice) | PASS | 0 charts, 0 guides |
 | glossary | ends with a bridge to the next section | PASS |  |
 
-## Paragraph level (159/159 pass)
+## Paragraph level (166/166 pass)
 
 | Where | Check | Result | Detail |
 |---|---|---|---|
@@ -196,6 +196,13 @@ Automatic checks of structure only: each section opens with an overview that nam
 | main study | point first, clear sentences | PASS | The next table gives the average level for each way of asking, on the … |
 | main study | point first, clear sentences | PASS | The last table pairs the same model on the same unit, asked two ways, … |
 | main study | point first, clear sentences | PASS | Held out, by reason: technical error (timeout or empty reply after ret… |
+| main study | point first, clear sentences | PASS | Each model’s average level on the four-level rubric, over the finished… |
+| main study | point first, clear sentences | PASS | A longer bar means a more generous model; the small text gives how man… |
+| main study | point first, clear sentences | PASS | The most generous model averages 2.29 and the strictest 1.79; that gap… |
+| main study | point first, clear sentences | PASS | The table gives the average level per plan section, so you can see whi… |
+| main study | point first, clear sentences | PASS | The next table gives the average level for each way of asking, on the … |
+| main study | point first, clear sentences | PASS | The last table pairs the same model on the same unit, asked two ways, … |
+| main study | point first, clear sentences | PASS | Held out, by reason: none. 2,953 more ratings belong to plans that are… |
 | main study | point first, clear sentences | PASS | Each holdout test changes one thing in a fictional plan and checks whe… |
 | main study | point first, clear sentences | PASS | The breadth stage (update U3) asks whether the models agree across man… |
 | main study | point first, clear sentences | PASS | The first table gives each model’s average level across these plans, f… |
@@ -203,10 +210,10 @@ Automatic checks of structure only: each section opens with an overview that nam
 | main study | point first, clear sentences | PASS | This block pools the waves on the plans finished in all of them, so ev… |
 | main study | point first, clear sentences | PASS | The first table gives each model’s average level across these plans, f… |
 | main study | point first, clear sentences | PASS | The second table gives the average level per plan section.… |
-| main study | point first, clear sentences | PASS | 244 more ratings belong to plans that are still running and are left o… |
+| main study | point first, clear sentences | PASS | 594 more ratings belong to plans that are still running and are left o… |
 | main study | point first, clear sentences | PASS | The first table gives each model’s average level across these plans, f… |
 | main study | point first, clear sentences | PASS | The second table gives the average level per plan section.… |
-| main study | point first, clear sentences | PASS | 0 more ratings belong to plans that are still running and are left out… |
+| main study | point first, clear sentences | PASS | 262 more ratings belong to plans that are still running and are left o… |
 | main study | point first, clear sentences | PASS | The first table gives each model’s average level across these plans, f… |
 | main study | point first, clear sentences | PASS | The second table gives the average level per plan section.… |
 | main study | point first, clear sentences | PASS | 60 more ratings belong to plans that are still running and are left ou… |
